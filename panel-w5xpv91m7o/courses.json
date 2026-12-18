@@ -82,6 +82,10 @@
         {
           "title": "Карта экспресс-подготовки (PNG)",
           "url": "https://sn208824-maker.github.io/kurs-oso/extras/karta_podgotovki.png"
+        },
+        {
+          "title": "Итоговое тестирование (симуляторы)",
+          "url": "https://sn208824-maker.github.io/kurs-oso/extras/itogovye_testy.html"
         }
       ]
     },
