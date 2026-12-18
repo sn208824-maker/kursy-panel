@@ -1,0 +1,94 @@
+{
+  "owner": "Сагидуллина Надежда Юрьевна",
+  "courses": [
+    {
+      "id": "oso",
+      "icon": "🏫",
+      "title": "Курс директоров ОСО",
+      "subtitle": "Организации среднего образования",
+      "daysCount": 12,
+      "status": "Опубликован",
+      "statusKind": "ok",
+      "site": "https://sn208824-maker.github.io/kurs-oso/",
+      "drive": "https://drive.google.com/drive/folders/16Ar79sEKo4AapHAqEq2h6pQq8WHbDEOM",
+      "driveLabel": "Папка на Google Диске",
+      "days": [
+        {"n": 1, "path": "day01/", "title": "Закон «Об образовании»: основы"},
+        {"n": 2, "path": "day02/", "title": "Трудовой кодекс: дисциплина, увольнение, споры"},
+        {"n": 3, "path": "day03/", "title": "Закон «О противодействии коррупции»"},
+        {"n": 4, "path": "day04/", "title": "Закон «О статусе педагога»"},
+        {"n": 5, "path": "day05/", "title": "Обобщение по основному блоку: Дни 1–4"},
+        {"n": 6, "path": "day06/", "title": "Закон «Об образовании»: система, принципы, компетенции и автономия школы"},
+        {"n": 7, "path": "day07/", "title": "Закон «Об образовании»: программы, учебный процесс, права участников"},
+        {"n": 8, "path": "day08/", "title": "ГОСО (Приказ № 348): начальное и основное среднее образование"},
+        {"n": 9, "path": "day09/", "title": "ГОСО (Приказ № 348): общее среднее образование, 10–11 классы"},
+        {"n": 10, "path": "day10/", "title": "Приказ № 385: организационная структура и порядок работы организаций среднего образования"},
+        {"n": 11, "path": "day11/", "title": "Приказ № 385: приём, перевод, отчисление учащихся и инклюзивное образование"},
+        {"n": 12, "path": "day12/", "title": "Приказ № 385: международные, интернатные, специализированные и комбинированные организации. Итоги Блока ОСО"}
+      ],
+      "extras": [
+        {"title": "Большой игровой тренажёр", "url": "https://sn208824-maker.github.io/kurs-oso/extras/big_trainer.html"},
+        {"title": "Карта экспресс-подготовки (PNG)", "url": "https://sn208824-maker.github.io/kurs-oso/extras/karta_podgotovki.png"}
+      ]
+    },
+    {
+      "id": "do",
+      "icon": "🧸",
+      "title": "Курс директоров Дошкольных организаций (ДО)",
+      "subtitle": "Дошкольные организации",
+      "daysCount": 12,
+      "status": "Сборка / готов к публикации",
+      "statusKind": "work",
+      "site": "https://sn208824-maker.github.io/kurs-do/",
+      "drive": "https://drive.google.com/drive/folders/1bmyO5XaYGpPykeGoCR2vLyk6KnSmmzgW",
+      "driveLabel": "Папка на Google Диске (исходная)",
+      "days": [
+        {"n": 1, "path": "day01/", "title": ""},
+        {"n": 2, "path": "day02/", "title": ""},
+        {"n": 3, "path": "day03/", "title": ""},
+        {"n": 4, "path": "day04/", "title": ""},
+        {"n": 5, "path": "day05/", "title": ""},
+        {"n": 6, "path": "day06/", "title": ""},
+        {"n": 7, "path": "day07/", "title": ""},
+        {"n": 8, "path": "day08/", "title": ""},
+        {"n": 9, "path": "day09/", "title": ""},
+        {"n": 10, "path": "day10/", "title": ""},
+        {"n": 11, "path": "day11/", "title": ""},
+        {"n": 12, "path": "day12/", "title": ""}
+      ],
+      "extras": []
+    },
+    {
+      "id": "tipo",
+      "icon": "🎓",
+      "title": "Курс директоров ТИПО",
+      "subtitle": "Организации технического и профессионального образования",
+      "daysCount": 17,
+      "status": "Сборка / готов к публикации",
+      "statusKind": "work",
+      "site": "https://sn208824-maker.github.io/kurs-tipo/",
+      "drive": "https://drive.google.com/drive/folders/1aNvFbu5T0FEbm4H1WjLEwII14nkrgC3b",
+      "driveLabel": "Папка на Google Диске (исходная)",
+      "days": [
+        {"n": 1, "path": "day01/", "title": ""},
+        {"n": 2, "path": "day02/", "title": ""},
+        {"n": 3, "path": "day03/", "title": ""},
+        {"n": 4, "path": "day04/", "title": ""},
+        {"n": 5, "path": "day05/", "title": ""},
+        {"n": 6, "path": "day06/", "title": ""},
+        {"n": 7, "path": "day07/", "title": ""},
+        {"n": 8, "path": "day08/", "title": ""},
+        {"n": 9, "path": "day09/", "title": ""},
+        {"n": 10, "path": "day10/", "title": ""},
+        {"n": 11, "path": "day11/", "title": ""},
+        {"n": 12, "path": "day12/", "title": ""},
+        {"n": 13, "path": "day13/", "title": ""},
+        {"n": 14, "path": "day14/", "title": ""},
+        {"n": 15, "path": "day15/", "title": ""},
+        {"n": 16, "path": "day16/", "title": ""},
+        {"n": 17, "path": "day17/", "title": ""}
+      ],
+      "extras": []
+    }
+  ]
+}

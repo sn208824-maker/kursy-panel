@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Личная панель курсов</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--deep:#0B3C5D;--tq:#0FA3B1;--tq2:#DDF5F7;--sky:#1E88C8;--gold:#D9A521;--gold2:#F6E3A8;--cream:#FFF8EC;--ink:#13293D;--ok:#1E9E5A;--okbg:#E3F6EA;
+--fh:"Montserrat","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--f:"Noto Sans","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f);color:var(--ink);background:var(--cream);line-height:1.5;font-size:16px}
+body:before{content:"";position:fixed;inset:0;z-index:-1;opacity:.07;background:url(motif.png) repeat;background-size:120px 60px}
+.band{height:22px;background:var(--deep) url(motif.png) repeat-x center/66px 33px}
+header.hero{background:linear-gradient(135deg,#0B3C5D 0%,#0E5C80 55%,#0FA3B1 100%);color:#fff}
+.hero .in{max-width:1180px;margin:0 auto;padding:22px 16px 20px}
+.hero .kicker{font:700 12px/1.2 var(--fh);letter-spacing:.06em;color:var(--gold2);text-transform:uppercase}
+.hero h1{font:800 clamp(24px,5vw,36px)/1.15 var(--fh);margin:6px 0 6px}.hero p{margin:0;opacity:.92;font-size:14px}
+main{max-width:1180px;margin:0 auto;padding:16px}
+.note{background:#FFF3D0;border-left:5px solid var(--gold);padding:10px 12px;border-radius:10px;font-size:14px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;align-items:start}
+.course{background:#fff;border:2px solid var(--gold2);border-radius:18px;padding:16px;box-shadow:0 6px 18px rgba(11,60,93,.08);display:flex;flex-direction:column;gap:12px}
+.course .top{display:flex;gap:12px;align-items:flex-start}
+.course .ic{font-size:34px;line-height:1;flex:none}
+.course h2{font:800 19px/1.25 var(--fh);color:var(--deep);margin:0 0 4px}
+.course .sub{font-size:13px;color:#5b6b7a}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-block;background:var(--tq2);color:var(--deep);font:800 12px var(--fh);padding:4px 10px;border-radius:99px}
+.st{display:inline-block;font:800 12px var(--fh);padding:4px 10px;border-radius:99px}
+.st.ok{background:var(--okbg);color:#146c3c;border:1px solid var(--ok)}
+.st.work{background:#FFF3D0;color:#7a5a00;border:1px solid var(--gold)}
+.links{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.links a{color:var(--sky);word-break:break-all;text-decoration:none;font-weight:600}
+.links a:hover{text-decoration:underline}
+.links .lbl{font-weight:700;color:var(--deep)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{appearance:none;border:0;border-radius:14px;background:var(--tq);color:#fff;font:700 15px var(--fh);padding:11px 14px;min-height:46px;cursor:pointer;touch-action:manipulation;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:1 1 auto}
+.btn:hover{filter:brightness(1.05)}.btn:focus-visible,.cp:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn.gold{background:var(--gold);color:var(--deep)}
+.btn.sec{background:#fff;color:var(--deep);border:2px solid var(--tq)}
+.btn.sm{flex:0 0 auto;min-height:38px;padding:7px 12px;font-size:13px;border-radius:10px}
+details{border-top:2px dashed var(--gold2);padding-top:10px}
+summary{cursor:pointer;font:800 15px var(--fh);color:var(--deep);padding:6px 0;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"▾";transition:transform .2s}details[open] summary:after{transform:rotate(180deg)}
+.days{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.days li{display:flex;gap:8px;align-items:center;background:var(--cream);border:1px solid #f0e2bf;border-radius:12px;padding:7px 8px 7px 10px}
+.days .dn{font:800 13px var(--fh);color:#fff;background:var(--deep);border-radius:8px;padding:3px 7px;flex:none}
+.days .dt{flex:1;min-width:0;font-size:13.5px;line-height:1.3}
+.days .dt a{color:var(--ink);text-decoration:none;font-weight:600}.days .dt a:hover{text-decoration:underline;color:var(--sky)}
+.days .dt small{display:block;color:#5b6b7a;font-size:11.5px;word-break:break-all}
+.cp{appearance:none;border:2px solid var(--tq);background:#fff;color:var(--deep);border-radius:10px;min-width:40px;min-height:40px;font-size:17px;cursor:pointer;flex:none;touch-action:manipulation}
+.cp:hover{background:var(--tq2)}
+.extras{margin-top:8px;font-size:13.5px}.extras a{color:var(--sky);font-weight:600}
+.foot{text-align:center;font-size:13px;color:#5b6b7a;padding:18px 10px 28px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--deep);color:#fff;font:700 15px var(--fh);padding:12px 20px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.25s;z-index:20;border:2px solid var(--gold)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.err{background:#FDE8E8;border:2px solid #D64545;border-radius:14px;padding:12px}
+@media (max-width:520px){main{padding:10px}.course{padding:13px}.grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="kicker">Личная панель · только для руководителя курсов</div>
+<h1>Курсы директоров</h1>
+<p id="owner"></p>
+</div><div class="band"></div></header>
+<main>
+<p class="note">🔒 Эта страница доступна только по этой ссылке. Обучающимся отправляйте ссылку на их курс или на конкретный день — кнопкой «Скопировать». Не пересылайте адрес этой панели.</p>
+<div id="app" class="grid" aria-live="polite"></div>
+</main>
+<div class="foot">Подготовка к тестированию НЦТ · панель курсов</div>
+<div id="toast" role="status"></div>
+<script>
+/* Данные курсов лежат в файле courses.json рядом с этой страницей.
+   Чтобы обновить названия дней, статусы или ссылки на папки Диска, достаточно поправить courses.json. */
+(function(){
+  var app=document.getElementById('app'), toast=document.getElementById('toast'), tt;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function show(msg){toast.textContent=msg;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on');},1800);}
+  function fallback(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,text.length);var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);return ok;}
+  function copy(text){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){show('Скопировано!');},function(){show(fallback(text)?'Скопировано!':'Не удалось скопировать');});}
+    else{show(fallback(text)?'Скопировано!':'Не удалось скопировать');}
+  }
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(b){copy(b.getAttribute('data-copy'));}});
+  function join(base,p){return base.replace(/\/?$/,'/')+(p||'').replace(/^\//,'');}
+  function render(data){
+    document.getElementById('owner').textContent=data.owner||'';
+    app.innerHTML=(data.courses||[]).map(function(c){
+      var days=(c.days||[]).map(function(d){
+        var url=d.url||join(c.site,d.path||('day'+String(d.n).padStart(2,'0')+'/'));
+        return '<li><span class="dn">'+esc(d.n)+'</span><span class="dt"><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">День '+esc(d.n)+(d.title?': '+esc(d.title):'')+'</a><small>'+esc(url)+'</small></span>'+
+          '<button class="cp" type="button" data-copy="'+esc(url)+'" title="Скопировать ссылку на день '+esc(d.n)+'" aria-label="Скопировать ссылку на день '+esc(d.n)+'">📋</button></li>';
+      }).join('');
+      var extras=(c.extras||[]).length?'<div class="extras"><b>Общие материалы:</b> '+c.extras.map(function(x){return '<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a> <button class="cp" style="min-width:32px;min-height:32px;font-size:14px" type="button" data-copy="'+esc(x.url)+'" aria-label="Скопировать ссылку: '+esc(x.title)+'">📋</button>';}).join(' · ')+'</div>':'';
+      return '<section class="course" id="'+esc(c.id)+'">'+
+        '<div class="top"><span class="ic">'+esc(c.icon||'📘')+'</span><div><h2>'+esc(c.title)+'</h2><div class="sub">'+esc(c.subtitle||'')+'</div></div></div>'+
+        '<div class="meta"><span class="pill">'+esc(c.daysCount||(c.days||[]).length)+' дней</span><span class="st '+esc(c.statusKind||'work')+'">'+esc(c.status||'')+'</span></div>'+
+        '<div class="links"><div><span class="lbl">Сайт курса:</span> <a href="'+esc(c.site)+'" target="_blank" rel="noopener noreferrer">'+esc(c.site)+'</a></div>'+
+        (c.drive?'<div><span class="lbl">'+esc(c.driveLabel||'Папка на Google Диске')+':</span> <a href="'+esc(c.drive)+'" target="_blank" rel="noopener noreferrer">открыть папку ↗</a></div>':'')+'</div>'+
+        '<div class="btns"><button class="btn gold" type="button" data-copy="'+esc(c.site)+'">📋 Скопировать ссылку для WhatsApp</button></div>'+
+        '<div class="btns"><a class="btn sec sm" href="'+esc(c.site)+'" target="_blank" rel="noopener noreferrer">🌐 Открыть сайт</a>'+
+        (c.drive?'<a class="btn sec sm" href="'+esc(c.drive)+'" target="_blank" rel="noopener noreferrer">📁 Google Диск</a> <button class="btn sec sm" type="button" data-copy="'+esc(c.drive)+'">📋 Ссылка на Диск</button>':'')+'</div>'+
+        '<details'+(c.openDays?' open':'')+'><summary>Ссылки на дни 1–'+esc((c.days||[]).length)+' для рассылки</summary><ul class="days">'+days+'</ul>'+extras+'</details>'+
+      '</section>';
+    }).join('');
+  }
+  fetch('courses.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(render)
+   .catch(function(e){app.innerHTML='<div class="err">Не удалось загрузить список курсов (courses.json). Обновите страницу.</div>';});
+})();
+</script>
+</body>
+</html>
