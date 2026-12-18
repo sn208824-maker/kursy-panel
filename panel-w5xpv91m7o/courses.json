@@ -262,7 +262,20 @@
           "title": "Генеральное повторение и пробное тестирование"
         }
       ],
-      "extras": []
+      "extras": [
+        {
+          "title": "Большой игровой тренажёр ТиПО",
+          "url": "https://sn208824-maker.github.io/kurs-tipo/extras/big_trainer.html"
+        },
+        {
+          "title": "Шпаргалка: главное по всем НПА",
+          "url": "https://sn208824-maker.github.io/kurs-tipo/extras/shpargalka.html"
+        },
+        {
+          "title": "Итоговое тестирование (симуляторы)",
+          "url": "https://sn208824-maker.github.io/kurs-tipo/extras/itogovye_testy.html"
+        }
+      ]
     }
   ]
 }
